@@ -1,7 +1,7 @@
 # RM Simulador ENEM
 
-Simulador de prova do ENEM que fiz para estudante treinar em formato de prova de verdade.
+Simulador de prova do ENEM que fiz para estudante treinar.
 
-Está no ar aqui: https://simulador.rmsoftpb.com.br
+Está no ar em https://simulador.rmsoftpb.com.br
 
-O código fica privado. Este repositório é só a vitrine dele.
+Este repositório é só para apresentar o projeto.
